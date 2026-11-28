@@ -33,6 +33,19 @@ Suite API đạt **4/4** theo Node test runner, gồm một nhóm kiểm thử v
 
 [Video demo do thành viên nhóm quay](evidence/notespace-demo.mp4) dài khoảng 37 giây, ghi lại chỉnh sửa và ghim ghi chú, thao tác với Trash, Settings và About.
 
+## Đối chiếu dữ liệu trên Vercel
+
+Ngày **29/11/2026** (giờ Việt Nam), Chrome mở bản Next.js công khai và đọc dữ liệu từ API production. `GET /api/test` trả HTTP 200. Với mỗi trang danh sách, phép thử so sánh toàn bộ ID trong các liên kết ghi chú trên giao diện với ID trong phản hồi API của chính lượt tải đó. [Mở NoteSpace](https://basic-web-note-frontend.vercel.app/) · [Kiểm tra kết nối](https://basic-web-note-backend.vercel.app/api/test)
+
+| Trang | Đối chiếu với API | Kết quả quan sát |
+| --- | --- | --- |
+| Home | Các ghi chú có `trashed = false` | Khớp cả 10 ID trên tổng số 11 ghi chú |
+| Pinned | Các ghi chú có `pinned = true` và `trashed = false` | Khớp cả 2 ID |
+| Trash | Các ghi chú có `trashed = true` | Khớp 1 ID |
+| Trình soạn | Mở một ghi chú đang hoạt động, so sánh tiêu đề, nội dung và tag với `GET /api/notes/:id` | Cả ba trường khớp |
+
+Số lượng trên là kết quả tại thời điểm kiểm tra. Các thao tác tạo, sửa, xóa dùng cơ sở dữ liệu thử nghiệm ở phần trên. Với cùng commit `b113b38`, CI đã khởi tạo lược đồ và chạy kiểm thử API trên PostgreSQL 17. [Kết quả CI](https://github.com/CauDravan/basic-web-note/actions/runs/46173279499)
+
 ## Lighthouse
 
 Lighthouse 13.6.0, cấu hình mobile mặc định, chạy trên bản production cục bộ với dữ liệu mẫu. Mở từng báo cáo HTML để xem chi tiết các chỉ số và audit.

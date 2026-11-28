@@ -1,18 +1,20 @@
-# Phân công và biên bản
+# Phân công đợt rà soát NoteSpace
 
-Các mốc kỹ thuật và công việc đã ghi nhận nằm trong [README](../README.md). Bảng dưới là phương án phân công phần còn lại để nhóm duyệt và bổ sung tài khoản GitHub, hạn cụ thể cùng liên kết issue.
+[Milestone rà soát trước khi nộp](https://github.com/CauDravan/basic-web-note/milestone/1) có hạn nội bộ **30/11/2026**. Mỗi issue ghi người nhận, tiêu chí hoàn thành và kết quả khi đóng việc.
 
-| Thành viên | Công việc đề xuất | Milestone đề xuất | Nhãn gợi ý | Issue |
-| --- | --- | --- | --- | --- |
-| Đặng Vĩnh Quang | Rà soát PostgreSQL, xác nhận triển khai và kiểm tra tài khoản CSDL cũ | Bản Next.js sau góp ý | `backend`, `security` | Chờ tạo |
-| Lê Tôn Hải | Đối chiếu wireframe bổ sung với các trang Next.js và ghi quyết định của nhóm | Bản Next.js sau góp ý | `design`, `documentation` | Chờ tạo |
-| Nguyễn Hữu Nhật | Kiểm thử trên điện thoại/tablet và góp ý UI/UX cho một nhóm | Peer review | `testing`, `peer-review` | Chờ tạo |
-| Nguyễn Trọng Tiến | Góp ý UI/UX cho nhóm thứ hai, ghi phản hồi nhận được và đối chiếu video | Peer review | `peer-review`, `documentation` | Chờ tạo |
+| Người nhận | Công việc | Nơi theo dõi |
+| --- | --- | --- |
+| `trungquoc113` | Đối chiếu giao diện Vercel với dữ liệu API, ghi kết quả và cập nhật README | [Issue #33](https://github.com/CauDravan/basic-web-note/issues/33) |
+| `CauDravan` | Duyệt wireframe và lược đồ PostgreSQL, ghi quyết định của nhóm | [Issue #34](https://github.com/CauDravan/basic-web-note/issues/34) |
+| `CauDravan` | Thêm mô tả trên trang GitHub của repo và xác nhận xử lý thông tin truy cập CSDL cũ | [Issue #35](https://github.com/CauDravan/basic-web-note/issues/35) |
 
-## Nội dung cần ghi sau buổi họp
+Ở đợt trước, `trungquoc113` mở PR bổ sung PostgreSQL và các bằng chứng Next.js, `CauDravan` merge ngày 28/11/2026. [Lịch sử PR #31](https://github.com/CauDravan/basic-web-note/pull/31)
 
-| Ngày, giờ | Thành viên dự | Nội dung thống nhất | Bằng chứng |
-| --- | --- | --- | --- |
-| Chờ họp nhóm | | Phân vai, hạn milestone, duyệt wireframe và lược đồ PostgreSQL | Link issue, PR hoặc biên bản |
+## Duyệt thiết kế và lược đồ
 
-Có thể dùng mô tả repo GitHub **NoteSpace is a Next.js note-taking app with PostgreSQL, search, pins, trash, and Gemini writing assistance.**
+- **Wireframe · mục 1(b).** Mở [wireframe ban đầu](wireframe.pdf) và [wireframe bổ sung](wireframe-nextjs.html), rồi đối chiếu vị trí điều hướng và các thao tác chính trên [bản Vercel](https://basic-web-note-frontend.vercel.app/). Ví dụ, ở Trash cần tìm được thao tác khôi phục và xóa vĩnh viễn.
+- **Lược đồ · mục 3(a).** Đối chiếu [ERD](erd.dbml) với [SQL](../backend/db/schema.sql). Khi xóa ghi chú cha, ghi chú con phải còn và `parent_id` chuyển thành `NULL`. Nhóm có thể xem phép thử này trong [kiểm thử API](../backend/test/notes.test.js).
+
+Người duyệt ghi ngày, người tham gia và quyết định cho từng phần vào [issue #34](https://github.com/CauDravan/basic-web-note/issues/34). Nếu phát hiện điểm cần sửa, ghi rõ trang hoặc trường dữ liệu và liên kết bản sửa trước khi đóng issue.
+
+**Biên bản phân vai · mục 1(a).** Khi nhóm có buổi họp, ghi ngày giờ, người thực sự tham dự, vai trò và phần việc đã thống nhất, rồi liên kết biên bản từ đây.
