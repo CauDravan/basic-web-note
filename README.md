@@ -18,7 +18,10 @@ NoteSpace là ứng dụng ghi chú của Nhóm 5, lớp Basic 2, học phần *
 | Theo dõi | Google Analytics 4 và Sentry trên bản triển khai |
 | Quản lý công việc | GitHub Issues, nhánh tính năng, Pull Requests và GitHub Actions |
 
-Bản [wireframe ban đầu](docs/wireframe.pdf) và [prototype HTML](docs/prototype.html) mô tả luồng thiết kế gốc. [Wireframe bổ sung](docs/wireframe-nextjs.html) gồm Pinned, Trash, Settings và About. Mở file HTML trong trình duyệt để đối chiếu bố cục. Mã HTML/CSS trong file là nguồn chỉnh sửa.
+### Wireframe
+
+- Wireframe ban đầu được xuất thành PDF bằng **ReportLab**, theo trường `Producer` của file. Prototype HTML mô tả luồng thiết kế gốc. [Wireframe PDF](docs/wireframe.pdf) · [Prototype HTML](docs/prototype.html)
+- Wireframe bổ sung cho **Pinned, Trash, Settings và About** được dựng trực tiếp bằng **HTML/CSS**. File HTML là mã nguồn chỉnh sửa và có thể mở trong trình duyệt để xem bố cục. [Mã nguồn wireframe bổ sung](docs/wireframe-nextjs.html)
 
 ## 2. Tính năng và trang
 
