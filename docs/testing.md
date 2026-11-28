@@ -33,7 +33,7 @@ Suite API đạt **4/4** theo Node test runner, gồm một nhóm kiểm thử v
 
 ### Video demo
 
-[Video nhóm quay ngày 29/11/2026](evidence/notespace-demo.mp4) theo dõi cùng một ghi chú trên bản Next.js triển khai ở Vercel. Các mốc dưới đây minh họa tương tác JavaScript (2c) và dữ liệu hiển thị trên các trang (3c).
+[Video nhóm quay ngày 29/11/2026](evidence/notespace-demo.mp4) theo dõi cùng một ghi chú trên bản Next.js triển khai ở Vercel. Các mốc dưới đây minh họa tương tác JavaScript và dữ liệu hiển thị trên các trang.
 
 | Thời gian | Thao tác và kết quả quan sát được |
 | --- | --- |
