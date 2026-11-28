@@ -198,7 +198,7 @@ Task 5 gồm góp ý bằng văn bản cho **hai nhóm khác** và xử lý góp
 
 | Nhóm | Trang và thao tác đã thử | Quan sát, ảnh hưởng và đề xuất | Link issue hoặc phản hồi |
 | --- | --- | --- | --- |
-| Nhóm thứ nhất | Chờ link dự án | Chờ review | |
+| ShopEasy · 29/11/2026 | Chrome 390 × 844, từ trang chủ bấm **Mua ngay** rồi chọn **Âm thanh** | Khi tải lỗi, danh sách hiện cả “0 sản phẩm” và “Failed to fetch”, dễ khiến người mua tưởng danh mục hết hàng. Đề xuất thông báo tiếng Việt kèm **Thử lại**, giữ bộ lọc và chỉ hiện số 0 khi tải thành công. | [Góp ý đã gửi](https://github.com/manhtoandng-boop/ShopEasy/issues/20) · [Ảnh khi thử](docs/evidence/shopeasy-mobile-products.png) |
 | Nhóm thứ hai | Chờ link dự án | Chờ review | |
 
 Mỗi góp ý nên ghi rõ tên trang, kích thước màn hình hoặc thiết bị, các bước thao tác, hành vi quan sát được, ảnh hưởng đến người dùng và cách sửa đề xuất. Kèm ảnh nếu giúp nhóm nhận tái hiện vấn đề.
