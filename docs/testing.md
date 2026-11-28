@@ -31,7 +31,16 @@ Suite API đạt **4/4** theo Node test runner, gồm một nhóm kiểm thử v
 
 Ảnh thực tế ở giao diện tối gồm [desktop](screenshots/nextjs/home-desktop.png), [tablet](screenshots/nextjs/home-tablet.png), [mobile](screenshots/nextjs/home-mobile.png), [sidebar mobile](screenshots/nextjs/sidebar-mobile.png) và [trình soạn mobile](screenshots/nextjs/editor-mobile.png). Thanh DevTools trong ảnh hiển thị 768 × 1024 trên tablet và 390 × 844 trên mobile.
 
-[Video demo do thành viên nhóm quay](evidence/notespace-demo.mp4) dài khoảng 37 giây, ghi lại chỉnh sửa và ghim ghi chú, thao tác với Trash, Settings và About.
+### Video demo
+
+[Video nhóm quay ngày 29/11/2026](evidence/notespace-demo.mp4) theo dõi cùng một ghi chú trên bản Next.js triển khai ở Vercel. Các mốc dưới đây minh họa tương tác JavaScript (2c) và dữ liệu hiển thị trên các trang (3c).
+
+| Thời gian | Thao tác và kết quả quan sát được |
+| --- | --- |
+| 00:00–00:11 | Từ Home, tạo ghi chú `demo`, nhập nội dung `123`. Trình soạn hiển thị `Saved`. |
+| 00:11–00:19 | Mở Pinned, quay lại trình soạn để ghim `demo`, rồi mở lại Pinned. Danh sách có thêm đúng ghi chú vừa ghim. |
+| 00:19–00:31 | Chuyển `demo` vào Trash rồi khôi phục. Ghi chú xuất hiện lại trên Home. Mở lại ghi chú thấy nội dung `123` vẫn còn. |
+| 00:31–00:40 | Chuyển `demo` vào Trash lần nữa, chọn xóa vĩnh viễn và xác nhận trong hộp thoại. Trash hiển thị 0 ghi chú. |
 
 ## Đối chiếu dữ liệu trên Vercel
 
