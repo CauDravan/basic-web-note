@@ -199,6 +199,7 @@ Task 5 gồm góp ý bằng văn bản cho **hai nhóm khác** và xử lý góp
 | Nhóm | Trang và thao tác đã thử | Quan sát, ảnh hưởng và đề xuất | Link issue hoặc phản hồi |
 | --- | --- | --- | --- |
 | ShopEasy · 29/11/2026 | Chrome 390 × 844, từ trang chủ bấm **Mua ngay** rồi chọn **Âm thanh** | Khi tải lỗi, danh sách hiện cả “0 sản phẩm” và “Failed to fetch”, dễ khiến người mua tưởng danh mục hết hàng. Đề xuất thông báo tiếng Việt kèm **Thử lại**, giữ bộ lọc và chỉ hiện số 0 khi tải thành công. | [Góp ý đã gửi](https://github.com/manhtoandng-boop/ShopEasy/issues/20) · [Ảnh khi thử](docs/evidence/shopeasy-mobile-products.png) |
+| ShopEasy · 29/11/2026 | Đọc tiêu đề trang chủ trên Chrome/Windows, desktop 1440 × 900 | Trong “Công nghệ cho cuộc sống tốt hơn”, chữ “ệ” và “ố” mảnh hơn phần còn lại. Chrome dùng cả Arial Black và Times New Roman Bold trong cùng tiêu đề. Đề xuất dùng phông đậm hỗ trợ đủ ký tự tiếng Việt. | [Góp ý về phông chữ](https://github.com/manhtoandng-boop/ShopEasy/issues/20) · [Ảnh tiêu đề trên desktop](docs/evidence/shopeasy-desktop-font.png) |
 | Nhóm thứ hai | Chờ link dự án | Chờ review | |
 
 Mỗi góp ý nên ghi rõ tên trang, kích thước màn hình hoặc thiết bị, các bước thao tác, hành vi quan sát được, ảnh hưởng đến người dùng và cách sửa đề xuất. Kèm ảnh nếu giúp nhóm nhận tái hiện vấn đề.
