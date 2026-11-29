@@ -198,7 +198,14 @@ Các ngày của M1–M6 ghi nhận công việc đã diễn ra. Sau đợt rà 
 | [NutriVN](docs/peer-review/nutrivn.md) | Mở màn quét từ nhật ký trống và tìm món khi AI nhận diện sai |
 | [Remi](docs/peer-review/remi.md) | Hoàn tác việc lặp lại và nhắc đúng các mục còn thiếu |
 
-**NoteSpace đã xử lý cả hai góp ý nhận được** về tìm kiếm trên Home mobile và bộ lọc trong Trash. [Xem phản hồi, bản sửa và kết quả kiểm thử](docs/peer-review/notespace.md)
+### Góp ý NoteSpace nhận được · Đã xử lý 2/2
+
+| Góp ý nhận được | Thay đổi đã triển khai | Kết quả kiểm thử |
+| --- | --- | --- |
+| Trên **Home ở điện thoại**, phải mở sidebar mới tìm được ghi chú. | Thêm ô **Search notes** ngay trên Home, dùng chung từ khóa với sidebar. | Trên Chrome 390 × 844, tìm `Checklist` khi sidebar đóng trả về 1 trong 2 ghi chú mẫu. [Ảnh Home](docs/evidence/issue-37-home-mobile.png) |
+| Trong **Trash**, từ khóa nằm trong sidebar nên dễ nhầm thùng rác đang trống. | Hiện từ khóa đang lọc và nút **Clear filter** ngay trong Trash. | Trên Vercel, `Checklist` cho 0 kết quả. Bấm **Clear filter** hiện lại 1 ghi chú, khớp dữ liệu API. [Ảnh Trash](docs/evidence/issue-37-trash-mobile.png) |
+
+[Chi tiết xử lý](docs/peer-review/notespace.md) · [Phản hồi trong issue #37 đã đóng](https://github.com/CauDravan/basic-web-note/issues/37#issuecomment-7250749621) · [Bản sửa trong PR #39](https://github.com/CauDravan/basic-web-note/pull/39)
 
 ## 12. Nhật ký phát triển
 
