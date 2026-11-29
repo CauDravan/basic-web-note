@@ -5,6 +5,7 @@ NoteSpace là ứng dụng ghi chú của Nhóm 5, lớp Basic 2, học phần *
 - [Mã nguồn và lịch sử dự án](https://github.com/CauDravan/basic-web-note)
 - [Mở NoteSpace trên Vercel](https://basic-web-note-frontend.vercel.app/) · [Kết quả đối chiếu giao diện với dữ liệu production](docs/testing.md#đối-chiếu-dữ-liệu-trên-vercel)
 - [Video demo Next.js trên Vercel (40 giây)](docs/evidence/notespace-demo.mp4) · [Các thao tác theo mốc thời gian](docs/testing.md#video-demo)
+- [Video demo trợ lý AI (53 giây)](docs/evidence/notespace-ai-demo.mp4) · [Mốc gợi ý tiêu đề, cải thiện văn phong và tóm tắt](docs/testing.md#video-demo-trợ-lý-ai)
 - [Kết quả kiểm thử](docs/testing.md)
 
 ## 1. Công nghệ và thiết kế
