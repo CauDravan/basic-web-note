@@ -175,7 +175,7 @@ Bằng chứng theo dõi của bản triển khai trước gồm [Google Analyti
 | M5 | Chuyển frontend sang Next.js | 27/11/2026 | Đã merge [PR #29](https://github.com/CauDravan/basic-web-note/pull/29) và [PR #30](https://github.com/CauDravan/basic-web-note/pull/30). [Issue #28](https://github.com/CauDravan/basic-web-note/issues/28) |
 | M6 | About, PostgreSQL, kiểm thử và bằng chứng Next.js | 28/11/2026 | Đã merge [PR #31](https://github.com/CauDravan/basic-web-note/pull/31). Công cụ và nguồn wireframe được bổ sung qua [PR #32](https://github.com/CauDravan/basic-web-note/pull/32) |
 | M7 | Góp ý hai nhóm và phản hồi cho NoteSpace | Đề xuất trước hạn nộp 1 ngày | Chờ trao đổi |
-| M8 | Kiểm tra production, duyệt thiết kế và hoàn tất cấu hình repo | Hạn nội bộ 30/11/2026 | Đã quay video và đối chiếu dữ liệu trên Vercel. Theo dõi các việc còn mở trong [GitHub Milestone](https://github.com/CauDravan/basic-web-note/milestone/1) |
+| M8 | Kiểm tra production, duyệt thiết kế và hoàn tất cấu hình repo | Hạn nội bộ 29/11/2026 | Đã quay video và đối chiếu dữ liệu trên Vercel. Theo dõi các việc còn mở trong [GitHub Milestone](https://github.com/CauDravan/basic-web-note/milestone/1) |
 
 Các ngày của M1–M6 ghi nhận công việc đã diễn ra. Sau đợt rà soát, nhóm nộp bài theo hạn chính thức do giảng viên công bố.
 
