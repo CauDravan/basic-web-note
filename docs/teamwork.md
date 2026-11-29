@@ -35,4 +35,4 @@ Tài khoản GitHub `trungquoc113`.
 
 Người duyệt ghi ngày, người tham gia và quyết định cho từng phần vào [issue #34](https://github.com/CauDravan/basic-web-note/issues/34). Nếu phát hiện điểm cần sửa, ghi rõ trang hoặc trường dữ liệu và liên kết bản sửa trước khi đóng issue.
 
-**Biên bản phân vai · mục 1(a).** Khi nhóm có buổi họp, ghi ngày giờ, người thực sự tham dự, vai trò và phần việc đã thống nhất, rồi liên kết biên bản từ đây.
+**Biên bản phân vai.** Khi nhóm có buổi họp, ghi ngày giờ, người thực sự tham dự, vai trò và phần việc đã thống nhất, rồi liên kết biên bản từ đây.
