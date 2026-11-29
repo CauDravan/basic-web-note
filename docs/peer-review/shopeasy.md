@@ -1,6 +1,14 @@
 # Góp ý của NoteSpace cho ShopEasy
 
-Ngày 29/11/2026, NoteSpace gửi năm góp ý sau khi thử cửa hàng trên Chrome. Tại thời điểm ghi nhận, issue đang mở và chưa có bình luận phản hồi. [ShopEasy #20](https://github.com/manhtoandng-boop/ShopEasy/issues/20)
+Ngày 29/11/2026, NoteSpace gửi năm góp ý sau khi thử cửa hàng trên Chrome. [ShopEasy #20](https://github.com/manhtoandng-boop/ShopEasy/issues/20)
+
+## Phản hồi của ShopEasy
+
+**Đã tiếp nhận · Issue đang mở.** ShopEasy đồng ý với các đề xuất. Với danh sách sản phẩm, nhóm sẽ hiển thị lỗi tải bằng tiếng Việt và thêm nút **Thử lại** giữ nguyên danh mục. Khi tải thành công nhưng danh mục trống, người mua sẽ có nút **Xem tất cả**. Nhóm hẹn kiểm thử hai trường hợp trên mobile và desktop, rồi đăng kết quả cùng liên kết PR vào issue. [Phản hồi của ShopEasy ngày 29/11/2026](https://github.com/manhtoandng-boop/ShopEasy/issues/20#issuecomment-7254593095)
+
+Bốn góp ý về vị trí cuộn, tên nút giỏ hàng, chính sách đổi trả và phông chữ được ghi nhận trong issue, nhưng phản hồi hiện tại chưa nêu cách xử lý riêng cho từng mục.
+
+## Góp ý NoteSpace đã gửi
 
 ### Trên điện thoại · 390 × 844
 
