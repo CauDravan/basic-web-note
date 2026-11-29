@@ -3,7 +3,8 @@
 NoteSpace là ứng dụng ghi chú của Nhóm 5, lớp Basic 2, học phần **CSB25022 – Web Design and Development**. Người dùng có thể tạo, tìm kiếm, ghim và khôi phục ghi chú, hoặc xem trước gợi ý từ trợ lý Gemini.
 
 - [Mã nguồn và lịch sử dự án](https://github.com/CauDravan/basic-web-note)
-- [Video demo Next.js do thành viên nhóm quay](docs/evidence/notespace-demo.mp4)
+- [Mở NoteSpace trên Vercel](https://basic-web-note-frontend.vercel.app/) · [Kết quả đối chiếu giao diện với dữ liệu production](docs/testing.md#đối-chiếu-dữ-liệu-trên-vercel)
+- [Video demo Next.js trên Vercel (40 giây)](docs/evidence/notespace-demo.mp4) · [Các thao tác theo mốc thời gian](docs/testing.md#video-demo)
 - [Kết quả kiểm thử](docs/testing.md)
 
 ## 1. Công nghệ và thiết kế
@@ -171,21 +172,23 @@ Bằng chứng theo dõi của bản triển khai trước gồm [Google Analyti
 | M2 | Home, Pinned, Trash, trình soạn và Settings | 10–15/11/2026 | Đã thực hiện |
 | M3 | Gemini, wireframe, ERD và dữ liệu mẫu | 15–18/11/2026 | Đã thực hiện |
 | M4 | Lighthouse, Analytics và Sentry bản cũ | 17–18/11/2026 | Đã thực hiện |
-| M5 | Chuyển frontend sang Next.js | 27/11/2026 | Đã merge ở `b465afc` |
-| M6 | About, PostgreSQL, kiểm thử và bằng chứng Next.js | 28/11/2026 | Có trong nhánh sửa |
+| M5 | Chuyển frontend sang Next.js | 27/11/2026 | Đã merge [PR #29](https://github.com/CauDravan/basic-web-note/pull/29) và [PR #30](https://github.com/CauDravan/basic-web-note/pull/30). [Issue #28](https://github.com/CauDravan/basic-web-note/issues/28) |
+| M6 | About, PostgreSQL, kiểm thử và bằng chứng Next.js | 28/11/2026 | Đã merge [PR #31](https://github.com/CauDravan/basic-web-note/pull/31). Công cụ và nguồn wireframe được bổ sung qua [PR #32](https://github.com/CauDravan/basic-web-note/pull/32) |
 | M7 | Góp ý hai nhóm và phản hồi cho NoteSpace | Đề xuất trước hạn nộp 1 ngày | Chờ trao đổi |
-| M8 | Rà soát bản triển khai, tự quay video demo và nộp bài | Theo hạn giảng viên công bố | Đã quay video, còn rà soát và nộp bài |
+| M8 | Kiểm tra production, duyệt thiết kế và hoàn tất cấu hình repo | Hạn nội bộ 30/11/2026 | Đã quay video và đối chiếu dữ liệu trên Vercel. Theo dõi các việc còn mở trong [GitHub Milestone](https://github.com/CauDravan/basic-web-note/milestone/1) |
+
+Các ngày của M1–M6 ghi nhận công việc đã diễn ra. Sau đợt rà soát, nhóm nộp bài theo hạn chính thức do giảng viên công bố.
 
 ## 10. Phân công thành viên
 
 | Thành viên | Công việc đã ghi nhận |
 | --- | --- |
-| Đặng Vĩnh Quang | Backend, frontend, Gemini, triển khai, seeder, ERD và README |
+| Đặng Vĩnh Quang | Backend, frontend, Gemini, triển khai, seeder, ERD và README. [PR #18](https://github.com/CauDravan/basic-web-note/pull/18) · [PR #26](https://github.com/CauDravan/basic-web-note/pull/26) |
 | Lê Tôn Hải | Wireframe ban đầu |
-| Nguyễn Hữu Nhật | Chờ bổ sung liên kết cho phần việc đã được giao |
-| Nguyễn Trọng Tiến | Chờ bổ sung liên kết cho phần việc đã được giao |
+| Nguyễn Hữu Nhật | PostgreSQL, kiểm thử, ảnh/video và tài liệu wireframe. [PR #31](https://github.com/CauDravan/basic-web-note/pull/31) · [PR #32](https://github.com/CauDravan/basic-web-note/pull/32) |
+| Nguyễn Trọng Tiến | Chưa có liên kết minh chứng trong repo |
 
-[Phương án phân công và mẫu biên bản](docs/teamwork.md) dùng để ghi người dự họp, hạn hoàn thành, kết quả duyệt wireframe và lược đồ, cùng đường dẫn issue hoặc PR.
+[Phân công đợt rà soát](docs/teamwork.md) ghi tài khoản nhận việc, hạn nội bộ và nơi nhóm ghi quyết định về wireframe, lược đồ PostgreSQL.
 
 ## 11. Peer review UI/UX
 
@@ -195,7 +198,8 @@ Task 5 gồm góp ý bằng văn bản cho **hai nhóm khác** và xử lý góp
 
 | Nhóm | Trang và thao tác đã thử | Quan sát, ảnh hưởng và đề xuất | Link issue hoặc phản hồi |
 | --- | --- | --- | --- |
-| Nhóm thứ nhất | Chờ link dự án | Chờ review | |
+| ShopEasy · 29/11/2026 | Chrome 390 × 844, từ trang chủ bấm **Mua ngay** rồi chọn **Âm thanh** | Khi tải lỗi, danh sách hiện cả “0 sản phẩm” và “Failed to fetch”, dễ khiến người mua tưởng danh mục hết hàng. Đề xuất thông báo tiếng Việt kèm **Thử lại**, giữ bộ lọc và chỉ hiện số 0 khi tải thành công. | [Góp ý đã gửi](https://github.com/manhtoandng-boop/ShopEasy/issues/20) · [Ảnh khi thử](docs/evidence/shopeasy-mobile-products.png) |
+| ShopEasy · 29/11/2026 | Đọc tiêu đề trang chủ trên Chrome/Windows, desktop 1440 × 900 | Trong “Công nghệ cho cuộc sống tốt hơn”, chữ “ệ” và “ố” mảnh hơn phần còn lại. Chrome dùng cả Arial Black và Times New Roman Bold trong cùng tiêu đề. Đề xuất dùng phông đậm hỗ trợ đủ ký tự tiếng Việt. | [Góp ý về phông chữ](https://github.com/manhtoandng-boop/ShopEasy/issues/20) · [Ảnh tiêu đề trên desktop](docs/evidence/shopeasy-desktop-font.png) |
 | Nhóm thứ hai | Chờ link dự án | Chờ review | |
 
 Mỗi góp ý nên ghi rõ tên trang, kích thước màn hình hoặc thiết bị, các bước thao tác, hành vi quan sát được, ảnh hưởng đến người dùng và cách sửa đề xuất. Kèm ảnh nếu giúp nhóm nhận tái hiện vấn đề.
