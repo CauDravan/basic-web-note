@@ -22,7 +22,7 @@ function IconBtn({ label, onClick, danger, children }) {
 }
 
 export default function NoteList({ mode }) {
-  const { notes, ready, error, q, load, update, destroy, createNote, creating } = useNotes();
+  const { notes, ready, error, query, q, setQuery, load, update, destroy, createNote, creating } = useNotes();
   const { toast, confirm } = useUI();
 
   const list = useMemo(() => {
@@ -107,6 +107,17 @@ export default function NoteList({ mode }) {
 
   return (
     <>
+      {mode === "home" && (
+        <input type="search" aria-label="Search notes" placeholder="Search notes" autoComplete="off"
+          className="home-search mb-2 w-full rounded-md border border-line bg-bg px-3 py-2 text-base placeholder:text-mut"
+          value={query} onChange={(e) => setQuery(e.target.value)} />
+      )}
+      {mode === "trash" && q && (
+        <div className="mb-2 flex flex-wrap items-center gap-2">
+          <span className="min-w-0 text-mut2 [overflow-wrap:anywhere]">Filtered by “{query.trim()}”</span>
+          <button type="button" className="btn" onClick={() => setQuery("")}>Clear filter</button>
+        </div>
+      )}
       <div className="flex items-center justify-between pb-1.5 pt-2.5">
         <h2 className="text-xs font-semibold text-mut">{LABEL[mode]}</h2>
         <span className="flex items-center gap-3">
