@@ -211,7 +211,7 @@ Mỗi góp ý nên ghi rõ tên trang, kích thước màn hình hoặc thiết 
 | [Issue #37](https://github.com/CauDravan/basic-web-note/issues/37) | Trên Home ở 390 × 844, phải mở sidebar để tìm ghi chú. | Thêm ô **Search notes** ngay trên Home ở màn hình rộng tối đa 760 px. Hai ô tìm kiếm dùng chung từ khóa. | Chrome 390 × 844, dữ liệu thử: nhập `Checklist` khi sidebar đóng, Home thu từ 2 ghi chú còn 1. [Ảnh Home](docs/evidence/issue-37-home-mobile.png) |
 | [Issue #37](https://github.com/CauDravan/basic-web-note/issues/37) | Trash hiện 0 ghi chú khi từ khóa từ Home vẫn đang lọc danh sách. | Giữ từ khóa khi chuyển trang để người dùng có thể tìm cả ghi chú đã xóa. Trash hiển thị từ khóa và nút **Clear filter**. | Với `Checklist`, Trash hiện 0 kết quả. Bấm **Clear filter** hiện lại 1 ghi chú đã xóa và xóa từ khóa ở sidebar. Đã kiểm tra trên mobile và thử nút bằng bàn phím trên desktop. [Ảnh Trash](docs/evidence/issue-37-trash-mobile.png) |
 
-Khi triển khai một góp ý, ghi liên kết PR và kết quả kiểm thử sau khi sửa. Nếu góp ý được ghi dưới dạng issue trong repo NoteSpace, PR có thể dùng `Closes #n` để nối với issue.
+Nhóm triển khai hai góp ý trong [PR #39](https://github.com/CauDravan/basic-web-note/pull/39).
 
 ## 12. Nhật ký phát triển
 
