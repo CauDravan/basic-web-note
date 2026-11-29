@@ -30,8 +30,8 @@ Tài khoản GitHub `trungquoc113`.
 
 ## Duyệt thiết kế và lược đồ
 
-- **Wireframe · mục 1(b).** Mở [wireframe ban đầu](wireframe.pdf) và [wireframe bổ sung](wireframe-nextjs.html), rồi đối chiếu vị trí điều hướng và các thao tác chính trên [bản Vercel](https://basic-web-note-frontend.vercel.app/). Ví dụ, ở Trash cần tìm được thao tác khôi phục và xóa vĩnh viễn.
-- **Lược đồ · mục 3(a).** Đối chiếu [ERD](erd.dbml) với [SQL](../backend/db/schema.sql). Khi xóa ghi chú cha, ghi chú con phải còn và `parent_id` chuyển thành `NULL`. Nhóm có thể xem phép thử này trong [kiểm thử API](../backend/test/notes.test.js).
+- **Wireframe .** Mở [wireframe ban đầu](wireframe.pdf) và [wireframe bổ sung](wireframe-nextjs.html), rồi đối chiếu vị trí điều hướng và các thao tác chính trên [bản Vercel](https://basic-web-note-frontend.vercel.app/). Ví dụ, ở Trash cần tìm được thao tác khôi phục và xóa vĩnh viễn.
+- **Lược đồ .** Đối chiếu [ERD](erd.dbml) với [SQL](../backend/db/schema.sql). Khi xóa ghi chú cha, ghi chú con phải còn và `parent_id` chuyển thành `NULL`. Nhóm có thể xem phép thử này trong [kiểm thử API](../backend/test/notes.test.js).
 
 Người duyệt ghi ngày, người tham gia và quyết định cho từng phần vào [issue #34](https://github.com/CauDravan/basic-web-note/issues/34). Nếu phát hiện điểm cần sửa, ghi rõ trang hoặc trường dữ liệu và liên kết bản sửa trước khi đóng issue.
 
