@@ -187,7 +187,7 @@ Các ngày của M1–M6 ghi nhận công việc đã diễn ra. Sau đợt rà 
 | Đặng Vĩnh Quang | Xây API ghi chú, ERD và dữ liệu mẫu bản MongoDB. Làm giao diện quản lý ghi chú, tích hợp Gemini, triển khai Vercel và chuyển frontend sang Next.js. Tối ưu bản HTML theo Lighthouse, tích hợp Google Analytics và Sentry, cập nhật README. [Minh chứng của Quang](docs/teamwork.md#đặng-vĩnh-quang) |
 | Lê Tôn Hải Vân | Chưa có liên kết minh chứng trong repo |
 | Nguyễn Hữu Nhật | Thiết kế wireframe ban đầu và bổ sung các màn hình Next.js. Chuyển sang PostgreSQL, cập nhật ERD, thêm kiểm thử API và CI. Làm trang About, sửa giao diện mobile, đo Lighthouse 4 trang, bổ sung ảnh và video demo. Đối chiếu dữ liệu Vercel, góp ý 3 nhóm và xử lý phản hồi cho NoteSpace. [Minh chứng của Nhật](docs/teamwork.md#nguyễn-hữu-nhật) |
-| Nguyễn Trọng Tiến | Chưa có liên kết minh chứng trong repo |
+| Nguyễn Trọng Tiến | <Điền công việc thực tế bạn đã làm, ví dụ: Lập bảng test thủ công, kiểm thử giao diện và tham gia review PR>. [Minh chứng của Tiến](https://github.com/CauDravan/basic-web-note/pull/48) |
 
 [Phân công đợt rà soát](docs/teamwork.md) ghi tài khoản nhận việc, hạn nội bộ và nơi nhóm ghi quyết định về wireframe, lược đồ PostgreSQL.
 
