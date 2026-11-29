@@ -21,7 +21,7 @@ NoteSpace là ứng dụng ghi chú của Nhóm 5, lớp Basic 2, học phần *
 
 ### Wireframe
 
-- Wireframe ban đầu được xuất thành PDF bằng **ReportLab**, theo trường `Producer` của file. Prototype HTML mô tả luồng thiết kế gốc. [Wireframe PDF](docs/wireframe.pdf) · [Prototype HTML](docs/prototype.html)
+- **Nguyễn Hữu Nhật** thiết kế wireframe ban đầu. Bản PDF được xuất bằng **ReportLab**, theo trường `Producer` của file. Prototype HTML mô tả luồng thiết kế gốc. [Wireframe PDF](docs/wireframe.pdf) · [Prototype HTML](docs/prototype.html)
 - Wireframe bổ sung cho **Pinned, Trash, Settings và About** được dựng trực tiếp bằng **HTML/CSS**. File HTML là mã nguồn chỉnh sửa và có thể mở trong trình duyệt để xem bố cục. [Mã nguồn wireframe bổ sung](docs/wireframe-nextjs.html)
 
 ## 2. Tính năng và trang
@@ -183,9 +183,9 @@ Các ngày của M1–M6 ghi nhận công việc đã diễn ra. Sau đợt rà 
 
 | Thành viên | Công việc đã ghi nhận |
 | --- | --- |
-| Đặng Vĩnh Quang | Backend, frontend, Gemini, triển khai, seeder, ERD và README. [PR #18](https://github.com/CauDravan/basic-web-note/pull/18) · [PR #26](https://github.com/CauDravan/basic-web-note/pull/26) |
-| Lê Tôn Hải | Wireframe ban đầu |
-| Nguyễn Hữu Nhật | PostgreSQL, kiểm thử, ảnh/video và tài liệu wireframe. [PR #31](https://github.com/CauDravan/basic-web-note/pull/31) · [PR #32](https://github.com/CauDravan/basic-web-note/pull/32) |
+| Đặng Vĩnh Quang | Xây API ghi chú, ERD và dữ liệu mẫu bản MongoDB. Làm giao diện quản lý ghi chú, tích hợp Gemini, triển khai Vercel và chuyển frontend sang Next.js. Tối ưu bản HTML theo Lighthouse, tích hợp Google Analytics và Sentry, cập nhật README. [Minh chứng của Quang](docs/teamwork.md#đặng-vĩnh-quang) |
+| Lê Tôn Hải Vân | Chưa có liên kết minh chứng trong repo |
+| Nguyễn Hữu Nhật | Thiết kế wireframe ban đầu và bổ sung các màn hình Next.js. Chuyển sang PostgreSQL, cập nhật ERD, thêm kiểm thử API và CI. Làm trang About, sửa giao diện mobile, đo Lighthouse 4 trang, bổ sung ảnh và video demo. Đối chiếu dữ liệu Vercel, góp ý 3 nhóm và xử lý phản hồi cho NoteSpace. [Minh chứng của Nhật](docs/teamwork.md#nguyễn-hữu-nhật) |
 | Nguyễn Trọng Tiến | Chưa có liên kết minh chứng trong repo |
 
 [Phân công đợt rà soát](docs/teamwork.md) ghi tài khoản nhận việc, hạn nội bộ và nơi nhóm ghi quyết định về wireframe, lược đồ PostgreSQL.
