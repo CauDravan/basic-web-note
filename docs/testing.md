@@ -42,6 +42,16 @@ Suite API đạt **4/4** theo Node test runner, gồm một nhóm kiểm thử v
 | 00:19–00:31 | Chuyển `demo` vào Trash rồi khôi phục. Ghi chú xuất hiện lại trên Home. Mở lại ghi chú thấy nội dung `123` vẫn còn. |
 | 00:31–00:40 | Chuyển `demo` vào Trash lần nữa, chọn xóa vĩnh viễn và xác nhận trong hộp thoại. Trash hiển thị 0 ghi chú. |
 
+### Video demo trợ lý AI
+
+Trong [video nhóm quay ngày 29/11/2026 (53 giây)](evidence/notespace-ai-demo.mp4), người dùng tạo ghi chú `demo`, nhập một đoạn tiếng Việt rồi xem trước và áp dụng lần lượt ba gợi ý của AI.
+
+| Mốc trong video | Thao tác và kết quả |
+| --- | --- |
+| 00:17–00:20 | Chọn **Use as title** để đổi tên `demo` thành “Ứng dụng AI trong quản lý thời gian và ghi chú”. |
+| 00:28–00:31 | Xem bản cải thiện văn phong rồi chọn **Replace text** để thay nội dung ghi chú. |
+| 00:47–00:50 | Xem bản tóm tắt rồi chọn **Insert at top**. Bản tóm tắt xuất hiện ở đầu, đoạn văn vẫn còn bên dưới. |
+
 ## Đối chiếu dữ liệu trên Vercel
 
 Ngày **29/11/2026** (giờ Việt Nam), Chrome mở bản Next.js công khai và đọc dữ liệu từ API production. `GET /api/test` trả HTTP 200. Với mỗi trang danh sách, phép thử so sánh toàn bộ ID trong các liên kết ghi chú trên giao diện với ID trong phản hồi API của chính lượt tải đó. [Mở NoteSpace](https://basic-web-note-frontend.vercel.app/) · [Kiểm tra kết nối](https://basic-web-note-backend.vercel.app/api/test)
