@@ -1,5 +1,5 @@
 "use client";
-import { useEffect } from "react";
+import { useCallback, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { House, Info, Search, Settings, SquarePen, Star, Trash2 } from "lucide-react";
@@ -18,8 +18,11 @@ export default function Sidebar() {
   const { notes, ready, error, query, q, setQuery, createNote, creating } = useNotes();
   const { sidebarOpen, setSidebarOpen } = useUI();
 
-  // Trên mobile, đóng sidebar sau khi chuyển trang
-  useEffect(() => { if (window.innerWidth <= 760) setSidebarOpen(false); }, [pathname, setSidebarOpen]);
+  const closeOnMobile = useCallback(() => {
+    if (window.innerWidth <= 760) setSidebarOpen(false);
+  }, [setSidebarOpen]);
+
+  useEffect(closeOnMobile, [pathname, closeOnMobile]);
 
   const live = notes.filter((n) => !n.trashed && matches(n, q)).sort(byUpdated);
   const favs = live.filter((n) => n.pinned);
@@ -29,7 +32,7 @@ export default function Sidebar() {
     const href = `/notes/${encodeURIComponent(noteId(n))}`;
     const active = pathname === href;
     return (
-      <Link key={noteId(n)} href={href} className={"sb-item" + (active ? " active" : "")} aria-current={active ? "page" : undefined}>
+      <Link key={noteId(n)} href={href} onNavigate={closeOnMobile} className={"sb-item" + (active ? " active" : "")} aria-current={active ? "page" : undefined}>
         <span className="w-5 flex-none text-center">{noteIcon(n)}</span>
         <span className="min-w-0 truncate">{noteTitle(n)}</span>
       </Link>
@@ -37,7 +40,7 @@ export default function Sidebar() {
   };
 
   const nav = (href, Icon, label) => (
-    <Link key={href} href={href} className={"sb-item" + (pathname === href ? " active" : "")}
+    <Link key={href} href={href} onNavigate={closeOnMobile} className={"sb-item" + (pathname === href ? " active" : "")}
       aria-current={pathname === href ? "page" : undefined}><Icon /><span>{label}</span></Link>
   );
 
