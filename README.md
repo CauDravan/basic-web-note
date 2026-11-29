@@ -192,26 +192,13 @@ Các ngày của M1–M6 ghi nhận công việc đã diễn ra. Sau đợt rà 
 
 ## 11. Peer review UI/UX
 
+| Nhóm nhận góp ý từ NoteSpace | Nội dung |
+| --- | --- |
+| [ShopEasy](docs/peer-review/shopeasy.md) | Danh sách sản phẩm, giỏ hàng, chính sách đổi trả và phông chữ |
+| [NutriVN](docs/peer-review/nutrivn.md) | Mở màn quét từ nhật ký trống và tìm món khi AI nhận diện sai |
+| [Remi](docs/peer-review/remi.md) | Hoàn tác việc lặp lại và nhắc đúng các mục còn thiếu |
 
-
-### Góp ý đã gửi
-
-| Nhóm | Trang và thao tác đã thử | Quan sát, ảnh hưởng và đề xuất | Link issue hoặc phản hồi |
-| --- | --- | --- | --- |
-| ShopEasy · 29/11/2026 | Chrome 390 × 844, từ trang chủ bấm **Mua ngay** rồi chọn **Âm thanh** | Khi tải lỗi, danh sách hiện cả “0 sản phẩm” và “Failed to fetch”, dễ khiến người mua tưởng danh mục hết hàng. Đề xuất thông báo tiếng Việt kèm **Thử lại**, giữ bộ lọc và chỉ hiện số 0 khi tải thành công. | [Góp ý đã gửi](https://github.com/manhtoandng-boop/ShopEasy/issues/20) · [Ảnh khi thử](docs/evidence/shopeasy-mobile-products.png) |
-| ShopEasy · 29/11/2026 | Đọc tiêu đề trang chủ trên Chrome/Windows, desktop 1440 × 900 | Trong “Công nghệ cho cuộc sống tốt hơn”, chữ “ệ” và “ố” mảnh hơn phần còn lại. Chrome dùng cả Arial Black và Times New Roman Bold trong cùng tiêu đề. Đề xuất dùng phông đậm hỗ trợ đủ ký tự tiếng Việt. | [Góp ý về phông chữ](https://github.com/manhtoandng-boop/ShopEasy/issues/20) · [Ảnh tiêu đề trên desktop](docs/evidence/shopeasy-desktop-font.png) |
-| Nhóm thứ hai | Chờ link dự án | Chờ review | |
-
-Mỗi góp ý nên ghi rõ tên trang, kích thước màn hình hoặc thiết bị, các bước thao tác, hành vi quan sát được, ảnh hưởng đến người dùng và cách sửa đề xuất. Kèm ảnh nếu giúp nhóm nhận tái hiện vấn đề.
-
-### Góp ý nhận được và cách xử lý
-
-| Nguồn góp ý | Nội dung | Quyết định và lý do | Thay đổi và bằng chứng |
-| --- | --- | --- | --- |
-| [Issue #37](https://github.com/CauDravan/basic-web-note/issues/37) | Trên Home ở 390 × 844, phải mở sidebar để tìm ghi chú. | Thêm ô **Search notes** ngay trên Home ở màn hình rộng tối đa 760 px. Hai ô tìm kiếm dùng chung từ khóa. | Chrome 390 × 844, dữ liệu thử: nhập `Checklist` khi sidebar đóng, Home thu từ 2 ghi chú còn 1. [Ảnh Home](docs/evidence/issue-37-home-mobile.png) |
-| [Issue #37](https://github.com/CauDravan/basic-web-note/issues/37) | Trash hiện 0 ghi chú khi từ khóa từ Home vẫn đang lọc danh sách. | Giữ từ khóa khi chuyển trang để người dùng có thể tìm cả ghi chú đã xóa. Trash hiển thị từ khóa và nút **Clear filter**. | Với `Checklist`, Trash hiện 0 kết quả. Bấm **Clear filter** hiện lại 1 ghi chú đã xóa và xóa từ khóa ở sidebar. Đã kiểm tra trên mobile và thử nút bằng bàn phím trên desktop. [Ảnh Trash](docs/evidence/issue-37-trash-mobile.png) |
-
-Nhóm triển khai hai góp ý trong [PR #39](https://github.com/CauDravan/basic-web-note/pull/39).
+**NoteSpace đã xử lý cả hai góp ý nhận được** về tìm kiếm trên Home mobile và bộ lọc trong Trash. [Xem phản hồi, bản sửa và kết quả kiểm thử](docs/peer-review/notespace.md)
 
 ## 12. Nhật ký phát triển
 
