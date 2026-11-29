@@ -192,7 +192,7 @@ Các ngày của M1–M6 ghi nhận công việc đã diễn ra. Sau đợt rà 
 
 ## 11. Peer review UI/UX
 
-Task 5 gồm góp ý bằng văn bản cho **hai nhóm khác** và xử lý góp ý của nhóm khác dành cho NoteSpace.
+
 
 ### Góp ý đã gửi
 
